@@ -1,0 +1,229 @@
+rank,player_id,player_name,position,team,tier,injury_status,availability_status,notes,manual_adjustment,avoid_flag,preferred_flag,ecr,market_adp,vbd,vbd_rank
+1,,Jahmyr Gibbs,RB,DET,1,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,1,1.6,407,1
+2,,Bijan Robinson,RB,ATL,1,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,2,2.0,369,2
+3,,Ja'Marr Chase,WR,CIN,2,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,3,3.1,243,8
+4,,Puka Nacua,WR,LAR,2,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,4,4.6,255,6
+5,,Jaxon Smith-Njigba,WR,SEA,2,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,5,7.3,235,10
+6,,Amon-Ra St. Brown,WR,DET,3,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,6,8.6,215,13
+7,,Christian McCaffrey,RB,SF,1,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,7,5.0,323,3
+8,,Jonathan Taylor,RB,IND,1,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,8,5.5,311,4
+9,,CeeDee Lamb,WR,DAL,4,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,9,10.9,141,26
+10,8138,James Cook,RB,BUF,2,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,10,9.7,241,9
+11,,Justin Jefferson,WR,MIN,4,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,11,11.8,139,28
+12,,Chase Brown,RB,CIN,2,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,12,17.2,227,11
+13,,A.J. Brown,WR,NE,5,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,13,19.2,117,35
+14,,Drake London,WR,ATL,4,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,14,21.3,147,24
+15,,Saquon Barkley,RB,PHI,2,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,15,11.1,221,12
+16,,De'Von Achane,RB,MIA,2,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,16,14.7,253,7
+17,,Brock Bowers,TE,LV,5,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,17,22.3,116,36
+18,,Nico Collins,WR,HOU,5,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,18,23.2,107,38
+19,,Omarion Hampton,RB,LAC,3,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,19,15.0,191,16
+20,8151,Kenneth Walker,RB,KC,3,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,20,17.4,203,14
+21,,Derrick Henry,RB,BAL,2,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,21,16.3,263,5
+22,12527,Ashton Jeanty,RB,LV,3,QUESTIONABLE,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD; static injury/status field; live Sleeper API should override,0,false,false,22,13.7,197,15
+23,,George Pickens,WR,DAL,5,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,23,25.2,115,37
+24,,Chris Olave,WR,NO,4,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,24,31.8,121,33
+25,8130,Trey McBride,TE,ARI,4,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,25,23.2,130,32
+26,11632,Malik Nabers,WR,NYG,5,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,26,29.4,93,41
+27,,Josh Allen,QB,BUF,4,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,27,20.9,140,27
+28,,DeVonta Smith,WR,PHI,6,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,28,34.7,79,49
+29,,Rashee Rice,WR,KC,4,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,29,29.4,133,31
+30,,Zay Flowers,WR,BAL,5,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,30,41.7,95,39
+31,,Kyren Williams,RB,LAR,3,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,31,26.0,179,19
+32,,Javonte Williams,RB,DAL,3,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,32,33.9,169,21
+33,,Tee Higgins,WR,CIN,6,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,33,38.6,65,55
+34,,Breece Hall,RB,NYJ,3,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,34,32.9,177,20
+35,,Lamar Jackson,QB,BAL,7,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,35,35.3,46,67
+36,,Tetairoa McMillan,WR,CAR,6,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,36,35.2,79,48
+37,,Garrett Wilson,WR,NYJ,5,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,37,44.8,83,45
+38,,Jaylen Waddle,WR,DEN,7,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,38,47.8,40,76
+39,,Ladd McConkey,WR,LAC,6,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,39,39.2,55,60
+40,,Colston Loveland,TE,CHI,6,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,40,43.4,70,53
+41,,Jeremiyah Love,RB,ARI,3,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,41,27.9,191,17
+42,,Emeka Egbuka,WR,TB,6,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,42,40.0,77,50
+43,,Josh Jacobs,RB,GB,3,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,43,28.5,185,18
+44,,Drake Maye,QB,NE,7,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,44,52.7,36,79
+45,7543,Travis Etienne,RB,NO,3,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,45,41.9,161,22
+46,,Terry McLaurin,WR,WAS,7,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,46,53.8,43,69
+47,,D'Andre Swift,RB,CHI,4,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,47,49.8,145,25
+48,,Davante Adams,WR,LAR,6,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,48,56.9,69,54
+49,,Joe Burrow,QB,CIN,8,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,49,53.2,18,103
+50,12519,Luther Burden,WR,CHI,7,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,50,59.6,39,77
+51,,Tyler Warren,TE,IND,7,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,51,50.9,46,68
+52,,Jameson Williams,WR,DET,6,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,52,57.7,63,57
+53,,Cam Skattebo,RB,NYG,4,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,53,37.0,157,23
+54,,Bucky Irving,RB,TB,4,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,54,45.4,133,30
+55,,Quinshon Judkins,RB,CLE,4,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,55,47.8,133,29
+56,,David Montgomery,RB,HOU,5,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,56,46.5,93,40
+57,,DJ Moore,WR,BUF,7,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,57,55.7,41,74
+58,,Christian Watson,WR,GB,7,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,58,68.6,32,82
+59,,Rome Odunze,WR,CHI,7,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,59,63.0,41,73
+60,,Mike Evans,WR,SF,7,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,60,61.0,36,80
+61,,Jayden Daniels,QB,WAS,7,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,61,65.7,42,71
+62,,Jalen Hurts,QB,PHI,7,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,62,62.2,36,78
+63,,Bhayshul Tuten,RB,JAX,5,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,63,59.1,119,34
+64,,Jadarian Price,RB,SEA,5,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,64,58.6,87,42
+65,,Parker Washington,WR,JAX,8,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,65,71.6,20,100
+66,,TreVeyon Henderson,RB,NE,5,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,66,51.7,84,43
+67,,Caleb Williams,QB,CHI,9,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,67,74.6,3,133
+68,9484,Tucker Kraft,TE,GB,8,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,68,65.9,21,98
+69,,Rhamondre Stevenson,RB,NE,5,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,69,76.4,83,44
+70,11628,Marvin Harrison,WR,ARI,7,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,70,73.0,32,83
+71,,Justin Herbert,QB,LAC,9,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,71,80.7,2,135
+72,,Carnell Tate,WR,TEN,8,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,72,67.3,13,107
+73,,Jaylen Warren,RB,PIT,5,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,73,69.1,82,47
+74,,Trevor Lawrence,QB,JAX,9,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,74,97.8,8,119
+75,11631,Brian Thomas,WR,JAX,8,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,75,71.2,19,102
+76,,Dak Prescott,QB,DAL,9,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,76,83.1,8,120
+77,,Tony Pollard,RB,TEN,5,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,77,79.0,82,46
+78,,DK Metcalf,WR,PIT,7,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,78,77.2,30,86
+79,12506,Harold Fannin,TE,CLE,7,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,79,75.8,42,72
+80,,Sam LaPorta,TE,DET,8,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,80,64.1,24,91
+81,,Rico Dowdle,RB,PIT,6,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,81,83.1,74,52
+82,,Chris Godwin,WR,TB,9,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,82,93.1,9,117
+83,,Jonathon Brooks,RB,CAR,6,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,83,88.3,59,58
+84,,Kyle Pitts,TE,ATL,8,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,84,70.5,24,92
+85,,Courtland Sutton,WR,DEN,7,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,85,82.4,32,84
+86,,J.K. Dobbins,RB,DEN,6,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,86,85.6,76,51
+87,,Quentin Johnston,WR,LAC,8,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,87,105.9,10,115
+88,6819,Michael Pittman,WR,PIT,8,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,88,104.0,17,104
+89,,Michael Wilson,WR,ARI,8,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,89,89.0,11,114
+90,,Blake Corum,RB,LAR,7,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,90,92.8,43,70
+91,,Chuba Hubbard,RB,CAR,6,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,91,77.6,65,56
+92,,Alec Pierce,WR,IND,7,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,92,95.7,31,85
+93,4217,George Kittle,TE,SF,7,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,93,86.7,26,88
+94,,Brock Purdy,QB,SF,8,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,94,121.1,12,108
+95,,Josh Downs,WR,IND,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,95,109.1,,
+96,,Jaxson Dart,QB,NYG,8,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,96,103.3,16,105
+97,,Jacory Croskey-Merritt,RB,WAS,6,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,97,98.7,51,63
+98,,Wan'Dale Robinson,WR,TEN,9,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,98,117.1,6,128
+99,,Bo Nix,QB,DEN,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,99,118.3,,
+100,,RJ Harvey,RB,DEN,7,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,100,81.1,49,65
+101,,Stefon Diggs,WR,WAS,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,101,115.3,,
+102,4046,Patrick Mahomes,QB,KC,9,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,102,111.6,5,131
+103,,Jordan Mason,RB,MIN,7,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,103,99.7,48,66
+104,,Jordan Addison,WR,MIN,9,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,104,100.1,8,122
+105,7567,Kenny Gainwell,RB,TB,6,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,105,107.0,57,59
+106,,Travis Kelce,TE,KC,8,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,106,95.9,20,101
+107,,Jayden Reed,WR,GB,8,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,107,101.4,11,113
+108,,Matthew Stafford,QB,LAR,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,108,106.2,,
+109,,Jared Goff,QB,DET,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,109,140.8,,
+110,,Kyle Monangai,RB,CHI,6,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,110,89.4,55,61
+111,,Jakobi Meyers,WR,JAX,8,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,111,123.0,12,110
+112,,Dalton Kincaid,TE,BUF,9,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,112,91.3,7,124
+113,,Makai Lemon,WR,PHI,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,113,87.8,,
+114,,Rachaad White,RB,WAS,6,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,114,119.1,53,62
+115,,Aaron Jones,RB,MIN,6,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,115,113.9,51,64
+116,,Dallas Goedert,TE,PHI,8,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,116,125.5,22,96
+117,,Isaiah Likely,TE,NYG,9,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,117,112.9,9,118
+118,,Baker Mayfield,QB,TB,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,118,152.9,,
+119,,Jordan Love,QB,GB,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,119,168.0,,
+120,,Kyler Murray,QB,MIN,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,120,145.0,,
+121,10219,Chris Rodriguez,RB,JAX,9,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,121,128.4,3,134
+122,,Romeo Doubs,WR,NE,9,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,122,129.6,2,140
+123,,Xavier Worthy,WR,KC,9,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,123,127.4,7,123
+124,,Mark Andrews,TE,BAL,8,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,124,119.1,12,111
+125,,Jalen Coker,WR,CAR,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,125,143.9,,
+126,,Matthew Golden,WR,GB,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,126,122.3,,
+127,,Tyler Shough,QB,NO,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,127,191.3,,
+128,,Tyler Allgeier,RB,ARI,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,128,131.3,,
+129,,Woody Marks,RB,HOU,8,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,129,141.6,22,97
+130,,Jake Ferguson,TE,DAL,9,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,130,108.0,6,129
+131,,Khalil Shakir,WR,BUF,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,131,146.1,,
+132,,KC Concepcion,WR,CLE,9,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,132,113.5,5,132
+133,,Jordyn Tyson,WR,NO,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,133,94.5,,
+134,,Tyjae Spears,RB,TEN,7,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,134,170.2,25,89
+135,,Deebo Samuel,WR,SF,9,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,135,131.7,2,139
+136,,Malik Willis,QB,MIA,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,136,194.7,,
+137,,Juwan Johnson,TE,NO,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,137,184.1,,
+138,,Tank Bigsby,RB,PHI,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,138,166.0,,
+139,,Keaton Mitchell,RB,LAC,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,139,165.1,,
+140,,Rashid Shaheed,WR,SEA,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,140,147.4,,
+141,,Jonah Coleman,RB,DEN,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,141,143.1,,
+142,,Sam Darnold,QB,SEA,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,142,183.6,,
+143,,De'Zhaun Stribling,WR,SF,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,143,124.3,,
+144,,Hunter Henry,TE,NE,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,144,149.7,,
+145,9753,Zach Charbonnet,RB,SEA,8,PUP,PUP,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD; static injury/status field; live Sleeper API should override,0,false,false,145,139.3,23,94
+146,,Dylan Sampson,RB,CLE,9,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,146,193.9,2,142
+147,,C.J. Stroud,QB,HOU,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,147,208.2,,
+148,,Chig Okonkwo,TE,WAS,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,148,195.0,,
+149,,Isiah Pacheco,RB,DET,8,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,149,171.3,24,93
+150,,Dalton Schultz,TE,HOU,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,150,211.6,,
+151,,MarShawn Lloyd,RB,GB,9,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,151,160.3,7,125
+152,,Alvin Kamara,RB,NO,8,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29; vbd=FantasyPros 10-team Half-PPR projection-based VBD,0,false,false,152,154.6,12,112
+153,,Adonai Mitchell,WR,NYJ,10,,,rank/ecr=FantasyPros broad Half-PPR ECR,0,false,false,153,,,
+154,,Cam Ward,QB,TEN,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,154,232.6,,
+155,11655,Tyrone Tracy,RB,NYG,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,155,133.5,,
+156,,Brenton Strange,TE,JAX,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,156,157.6,,
+157,,Daniel Jones,QB,IND,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,157,213.2,,
+158,,Denzel Boston,WR,CLE,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,158,158.0,,
+159,,Tre Tucker,WR,LV,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,159,185.1,,
+160,8154,Brian Robinson,RB,ATL,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,160,172.0,,
+161,,Jerry Jeudy,WR,CLE,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,162,214.2,,
+162,,Jauan Jennings,WR,MIN,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,163,201.5,,
+163,,Jalen McMillan,WR,TB,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,164,197.4,,
+164,,Tre' Harris,WR,LAC,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,165,233.1,,
+165,,Ray Davis,RB,BUF,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,167,209.5,,
+166,,Dontayvion Wicks,WR,PHI,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,168,205.7,,
+167,,Kayshon Boutte,WR,HOU,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,169,206.1,,
+168,,Terrance Ferguson,TE,LAR,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,170,207.3,,
+169,,AJ Barner,TE,SEA,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,171,196.2,,
+170,,Bryce Young,QB,CAR,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,172,235.9,,
+171,,Ryan Flournoy,WR,DAL,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,173,239.4,,
+172,,Pat Bryant,WR,DEN,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,174,209.8,,
+173,,Omar Cooper,WR,NYJ,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,175,191.2,,
+174,,T.J. Hockenson,TE,MIN,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,176,182.5,,
+175,,Emmett Johnson,RB,KC,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,177,197.3,,
+176,,Malik Washington,WR,MIA,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,178,181.5,,
+177,,Jalen Nailor,WR,LV,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,179,167.3,,
+178,,Calvin Ridley,WR,TEN,10,,,rank/ecr=FantasyPros broad Half-PPR ECR,0,false,false,180,,,
+179,,Keenan Allen,WR,IND,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,181,178.6,,
+180,12493,Oronde Gadsden,TE,LAC,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,182,149.6,,
+181,,Kimani Vidal,RB,LAC,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,183,241.2,,
+182,,Jacoby Brissett,QB,ARI,10,,,rank/ecr=FantasyPros broad Half-PPR ECR,0,false,false,184,,,
+183,,Kenyon Sadiq,TE,NYJ,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,186,173.3,,
+184,,Gunnar Helm,TE,TEN,10,,,rank/ecr=FantasyPros broad Half-PPR ECR,0,false,false,188,,,
+185,,Nicholas Singleton,RB,TEN,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,189,199.8,,
+186,,Jaylin Noel,WR,HOU,10,,,rank/ecr=FantasyPros broad Half-PPR ECR,0,false,false,193,,,
+187,,Travis Hunter,WR,JAX,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,194,176.0,,
+188,,Jaydon Blue,RB,DAL,10,,,rank/ecr=FantasyPros broad Half-PPR ECR; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,196,212.0,,
+189,,Rashod Bateman,WR,BAL,10,,,rank/ecr=FantasyPros broad Half-PPR ECR,0,false,false,200,,,
+190,,Jayden Higgins,WR,HOU,10,,,deep fallback rank=124; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,200.6,,
+191,,Mike Washington,RB,LV,10,,,deep fallback rank=135; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,159.3,,
+192,,Kaelon Black,RB,SF,10,,,deep fallback rank=149; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,177.8,,
+193,,Braelon Allen,RB,NYJ,10,,,deep fallback rank=159; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,190.1,,
+194,,Cyrus Allen,WR,KC,10,,,deep fallback rank=160; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,179.7,,
+195,,Aaron Rodgers,QB,PIT,10,,,deep fallback rank=180; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,237.3,,
+196,,Darren Waller,TE,CAR,10,,,deep fallback rank=181,0,false,false,,,,
+197,,Greg Dulcich,TE,MIA,10,,,deep fallback rank=182; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,242.4,,
+198,,Ja'Kobi Lane,WR,BAL,10,,,deep fallback rank=183; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,161.6,,
+199,,Malik Davis,RB,DAL,10,,,deep fallback rank=188,0,false,false,,,,
+200,,Tyquan Thornton,WR,KC,10,,,deep fallback rank=189,0,false,false,,,,
+201,,Kaytron Allen,RB,WAS,10,,,deep fallback rank=190,0,false,false,,,,
+202,,Fernando Mendoza,QB,LV,10,,,deep fallback rank=199; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,188.5,,
+203,,Ted Hurst,WR,TB,10,,,deep fallback rank=200; market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,238.8,,
+204,,George Holani,RB,SEA,10,,,deep fallback rank=201,0,false,false,,,,
+205,HOU,Houston Texans,DEF,HOU,10,,,market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,110.1,,
+206,LAR,Los Angeles Rams,DEF,LAR,10,,,market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,101.4,,
+207,SEA,Seattle Seahawks,DEF,SEA,10,,,market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,116.5,,
+208,DEN,Denver Broncos,DEF,DEN,10,,,market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,125.2,,
+209,PHI,Philadelphia Eagles,DEF,PHI,10,,,market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,130.8,,
+210,NE,New England Patriots,DEF,NE,10,,,market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,148.7,,
+211,PIT,Pittsburgh Steelers,DEF,PIT,10,,,market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,169.4,,
+212,MIN,Minnesota Vikings,DEF,MIN,10,,,market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,153.2,,
+213,JAX,Jacksonville Jaguars,DEF,JAX,10,,,market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,155.3,,
+214,LAC,Los Angeles Chargers,DEF,LAC,10,,,market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,163.4,,
+215,BAL,Baltimore Ravens,DEF,BAL,10,,,market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,134.7,,
+216,KC,Kansas City Chiefs,DEF,KC,10,,,market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,227.3,,
+217,,Brandon Aubrey,K,DAL,10,,,market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,135.5,,
+218,,Ka'imi Fairbairn,K,HOU,10,,,market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,137.5,,
+219,,Cameron Dicker,K,LAC,10,,,market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,136.4,,
+220,,Jason Myers,K,SEA,10,,,market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,137.5,,
+221,,Cam Little,K,JAX,10,,,market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,142.7,,
+222,,Harrison Mevis,K,LAR,10,,,market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,156.0,,
+223,,Jake Bates,K,DET,10,,,market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,151.8,,
+224,,Tyler Loop,K,BAL,10,,,market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,189.9,,
+225,,Evan McPherson,K,CIN,10,,,market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,161.6,,
+226,,Cairo Santos,K,CHI,10,,,,0,false,false,,,,
+227,,Harrison Butker,K,KC,10,,,market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,179.9,,
+228,,Chase McLaughlin,K,TB,10,,,market_adp=Sleeper Half-PPR primary market 2026-08-29,0,false,false,,224.7,,

@@ -1,0 +1,51 @@
+{
+  "user_id": "u9",
+  "draft": {
+    "draft_id": "demo-draft",
+    "status": "drafting",
+    "type": "snake",
+    "settings": {"teams": 10, "rounds": 16, "slots_qb": 1, "slots_rb": 2, "slots_wr": 2, "slots_te": 1, "slots_flex": 2, "slots_k": 1, "slots_def": 1, "slots_bn": 6},
+    "metadata": {"scoring_type": "half_ppr"},
+    "draft_order": {"u1": 1, "u2": 2, "u3": 3, "u4": 4, "u5": 5, "u6": 6, "u7": 7, "u8": 8, "u9": 9, "u10": 10},
+    "slot_to_roster_id": {"1": 1, "2": 2, "3": 3, "4": 4, "5": 5, "6": 6, "7": 7, "8": 8, "9": 9, "10": 10}
+  },
+  "players": {
+    "sim001": {"full_name": "Avery Anchor", "position": "RB", "team": "AAA", "status": "Active"},
+    "sim002": {"full_name": "Blake Burst", "position": "WR", "team": "BBB", "status": "Active"},
+    "sim003": {"full_name": "Casey Catch", "position": "WR", "team": "CCC", "status": "Active"},
+    "sim004": {"full_name": "Devon Dash", "position": "RB", "team": "DDD", "status": "Active"},
+    "sim005": {"full_name": "Emery Elite", "position": "TE", "team": "EEE", "status": "Active"},
+    "sim006": {"full_name": "Finley Favorite", "position": "RB", "team": "FFF", "status": "Active"},
+    "sim007": {"full_name": "Gray Gain", "position": "WR", "team": "GGG", "status": "Active"},
+    "sim008": {"full_name": "Harper Hands", "position": "WR", "team": "HHH", "status": "Active"},
+    "sim009": {"full_name": "Indigo Impact", "position": "RB", "team": "III", "status": "Active"},
+    "sim010": {"full_name": "Jordan Jet", "position": "WR", "team": "JJJ", "status": "Active"},
+    "sim011": {"full_name": "Kai Keeper", "position": "QB", "team": "KKK", "status": "Active"},
+    "sim012": {"full_name": "Lane Lift", "position": "WR", "team": "LLL", "status": "Active"},
+    "sim013": {"full_name": "Morgan Motor", "position": "RB", "team": "MMM", "status": "Active"},
+    "sim014": {"full_name": "Nico Nimble", "position": "WR", "team": "NNN", "status": "Active"},
+    "sim015": {"full_name": "Oakley Open", "position": "TE", "team": "OOO", "status": "Active"}
+  },
+  "rankings": [
+    {"rank": 8, "player_id": "sim006", "player_name": "Finley Favorite", "position": "RB", "team": "FFF", "tier": "1", "ecr": 8, "market_adp": 9, "vbd": 145},
+    {"rank": 10, "player_id": "sim009", "player_name": "Indigo Impact", "position": "RB", "team": "III", "tier": "2", "ecr": 10, "market_adp": 15, "vbd": 130},
+    {"rank": 11, "player_id": "sim012", "player_name": "Lane Lift", "position": "WR", "team": "LLL", "tier": "2", "ecr": 11, "market_adp": 11, "vbd": 125},
+    {"rank": 12, "player_id": "sim013", "player_name": "Morgan Motor", "position": "RB", "team": "MMM", "tier": "2", "ecr": 12, "market_adp": 14, "vbd": 120},
+    {"rank": 13, "player_id": "sim014", "player_name": "Nico Nimble", "position": "WR", "team": "NNN", "tier": "2", "ecr": 13, "market_adp": 18, "vbd": 115},
+    {"rank": 14, "player_id": "sim015", "player_name": "Oakley Open", "position": "TE", "team": "OOO", "tier": "2", "ecr": 14, "market_adp": 20, "vbd": 110}
+  ],
+  "picks": [
+    {"pick_no": 1, "round": 1, "draft_slot": 1, "player_id": "sim001", "picked_by": "u1", "roster_id": 1},
+    {"pick_no": 2, "round": 1, "draft_slot": 2, "player_id": "sim002", "picked_by": "u2", "roster_id": 2},
+    {"pick_no": 3, "round": 1, "draft_slot": 3, "player_id": "sim003", "picked_by": "u3", "roster_id": 3},
+    {"pick_no": 4, "round": 1, "draft_slot": 4, "player_id": "sim004", "picked_by": "u4", "roster_id": 4},
+    {"pick_no": 5, "round": 1, "draft_slot": 5, "player_id": "sim005", "picked_by": "u5", "roster_id": 5},
+    {"pick_no": 6, "round": 1, "draft_slot": 6, "player_id": "sim006", "picked_by": "u6", "roster_id": 6},
+    {"pick_no": 7, "round": 1, "draft_slot": 7, "player_id": "sim007", "picked_by": "u7", "roster_id": 7},
+    {"pick_no": 8, "round": 1, "draft_slot": 8, "player_id": "sim008", "picked_by": "u8", "roster_id": 8},
+    {"pick_no": 9, "round": 1, "draft_slot": 9, "player_id": "sim009", "picked_by": "u9", "roster_id": 9},
+    {"pick_no": 10, "round": 1, "draft_slot": 10, "player_id": "sim010", "picked_by": "u10", "roster_id": 10},
+    {"pick_no": 11, "round": 2, "draft_slot": 10, "player_id": "sim011", "picked_by": "u10", "roster_id": 10},
+    {"pick_no": 12, "round": 2, "draft_slot": 9, "player_id": "sim012", "picked_by": "u9", "roster_id": 9}
+  ]
+}
